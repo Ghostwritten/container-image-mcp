@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "container-image": {
+      "command": "../../bin/container-image-mcp",
+      "args": ["serve", "--backend", "skopeo"],
+      "env": {
+        "DOCKER_CONFIG": "${env:HOME}/.docker"
+      }
+    }
+  }
+}
